@@ -16,3 +16,5 @@ pip install -r requirements.txt
 - `image_ops.py`: các hàm xử lý ảnh
 - `main.py`: chạy xử lý hàng loạt
 - `benchmark.py`: đo tốc độ
+- `chuong2_demo.py`: ví dụ minh họa kiến thức NumPy ở Phần 2 của báo cáo
+- `kichthuoc.py`: xác định kích thước (rộng × cao, đơn vị pixel) của ảnh đầu vào
